@@ -11,7 +11,10 @@
     "dev": "next dev",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint .",
-    "build": "next build"
+    "build": "next build",
+    "fiber": "node scripts/build-fiber.mjs",
+    "predev": "npm run fiber",
+    "prebuild": "npm run fiber"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

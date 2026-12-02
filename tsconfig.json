@@ -27,6 +27,7 @@
     "next-env.d.ts",
     "app/**/*.tsx",
     "components/**/*.tsx",
+    "hooks/**/*.ts",
     "lib/**/*.ts",
     "src/**/*.tsx",
     ".next/types/**/*.ts",

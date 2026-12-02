@@ -11,8 +11,10 @@
     "dev": "next dev",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint .",
+    "test": "playwright test",
     "build": "next build",
     "build:standalone": "npm run build && node scripts/standalone.mjs",
+    "pretest": "npm run build:standalone",
     "fiber": "node scripts/build-fiber.mjs",
     "predev": "npm run fiber",
     "prebuild": "npm run fiber"

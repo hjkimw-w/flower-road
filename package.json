@@ -1,0 +1,39 @@
+{
+  "name": "flower-road",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flower Road — an interactive night valley of flowers.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hjkimw-w/flower-road.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "build": "next build"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "0.28.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.34",
+    "tailwindcss": "4.3.5",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
